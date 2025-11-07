@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matcha Making Game</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Arial', sans-serif;
+            background: linear-gradient(135deg, #e8f5e9 0%, #c8e6c9 100%);
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            min-height: 100vh;
+            overflow: hidden;
+        }
+
+        #gameContainer {
+            text-align: center;
+        }
+
+        h1 {
+            color: #2e7d32;
+            margin-bottom: 20px;
+            font-size: 2.5em;
+            text-shadow: 2px 2px 4px rgba(0,0,0,0.1);
+        }
+
+        #gameCanvas {
+            border: 4px solid #4caf50;
+            border-radius: 10px;
+            box-shadow: 0 10px 30px rgba(0,0,0,0.3);
+            background: #f1f8e9;
+            cursor: pointer;
+        }
+
+        #instructions {
+            margin-top: 20px;
+            padding: 15px;
+            background: rgba(255, 255, 255, 0.9);
+            border-radius: 10px;
+            max-width: 800px;
+            color: #1b5e20;
+            box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+        }
+
+        #instructions h2 {
+            margin-bottom: 10px;
+            color: #2e7d32;
+        }
+
+        #instructions p {
+            margin: 5px 0;
+            font-size: 14px;
+        }
+
+        .highlight {
+            color: #f57c00;
+            font-weight: bold;
+        }
+    </style>
+</head>
+<body>
+    <div id="gameContainer">
+        <h1>🍵 Matcha Making Game 🍵</h1>
+        <canvas id="gameCanvas" width="800" height="600"></canvas>
+        <div id="instructions">
+            <h2>How to Play:</h2>
+            <p><span class="highlight">Step 1:</span> Click the matcha powder, then click the bowl to add powder</p>
+            <p><span class="highlight">Step 2:</span> Click the kettle, then click the bowl to pour hot water</p>
+            <p><span class="highlight">Step 3:</span> Click the whisk, then rotate your mouse in circles to whisk the matcha</p>
+            <p><span class="highlight">Goal:</span> Make perfect usucha (thin matcha tea)!</p>
+        </div>
+    </div>
+
+    <script src="game.js"></script>
+</body>
+</html>
